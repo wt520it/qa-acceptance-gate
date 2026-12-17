@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="266" viewBox="0 0 1120 266" role="img" aria-labelledby="title desc">
+  <title id="title">QA Acceptance Gate</title>
+  <desc id="desc">Three evidence paths converge at a review checkpoint. A gap in one path remains visible.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".35">
+      <stop stop-color="#101827"/><stop offset="1" stop-color="#102f3b"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#8ddbcf" opacity=".2"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="266" rx="18" fill="url(#bg)"/>
+  <rect x="648" width="461" height="266" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M54 56h30" stroke="#67ead2" stroke-width="4"/>
+    <text x="98" y="61" font-size="15" fill="#73ead8" font-weight="700" letter-spacing="3">AGENT SKILL   /   RELEASE REVIEW</text>
+    <text x="50" y="143" fill="#f6f9ff" font-size="56" font-weight="700" letter-spacing="-1.7">QA Acceptance Gate</text>
+    <text x="54" y="202" font-size="22" fill="#c1d4df">Trace every release decision back to evidence.</text>
+  </g>
+  <g stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M710 61H855Q885 61 885 91V103Q885 133 915 133H1035M710 133H785M847 133H920M710 205H855Q885 205 885 175V163Q885 133 915 133" stroke="#60dbc9"/>
+    <path d="M785 133h62" stroke="#ffc482" stroke-dasharray="3 9"/>
+    <g stroke="#65e6ce" fill="#112838">
+      <circle cx="730" cy="61" r="8"/><circle cx="817" cy="61" r="8"/>
+      <circle cx="730" cy="133" r="8"/><circle cx="730" cy="205" r="8"/><circle cx="817" cy="205" r="8"/>
+      <rect x="933" y="107" width="52" height="52" rx="9" transform="rotate(45 959 133)"/>
+    </g>
+    <circle cx="817" cy="133" r="9" fill="#132b39" stroke="#ffc482"/>
+    <path d="M953 122v22m12-22v22M1025 123l10 10-10 10" stroke="#dbfdf7"/>
+  </g>
+</svg>
