@@ -1,0 +1,4 @@
+interface:
+  display_name: "QA Acceptance Gate"
+  short_description: "Trace release decisions to real user journeys and evidence"
+  default_prompt: "Use $qa-acceptance-gate to review this candidate against its acceptance criteria and report missing evidence."
